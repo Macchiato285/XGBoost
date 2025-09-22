@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>XGBoost Prediction</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .form-container { max-width: 400px; margin: auto; }
+        input { width: 100%; padding: 8px; margin: 5px 0; }
+        button { padding: 10px; background: #007BFF; color: white; border: none; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        .result { margin-top: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Dự đoán bằng XGBoost</h2>
+        <form action="/predict" method="post">
+            <label>Feature 1:</label>
+            <input type="text" name="f1" required>
+            <label>Feature 2:</label>
+            <input type="text" name="f2" required>
+            <label>Feature 3:</label>
+            <input type="text" name="f3" required>
+            <label>Feature 4:</label>
+            <input type="text" name="f4" required>
+            <label>Feature 5:</label>
+            <input type="text" name="f5" required>
+            <button type="submit">Dự đoán</button>
+        </form>
+        <div class="result">
+            {{ prediction_text }}
+        </div>
+    </div>
+</body>
+</html>
